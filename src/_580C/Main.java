@@ -2,8 +2,6 @@ package _580C;
 
 import java.util.ArrayList;
 import java.util.Scanner;
-import java.util.Stack;
-
 public class Main {
     static int answer;
     public static void main(String[] args){
